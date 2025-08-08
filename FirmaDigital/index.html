@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTRATOS SIMPLES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="formularios">
+        <h1 class="Ttitulo">Contrato de Alquiler</h1>
+        <div class="formulario">
+            <form action="" class="arrendatario">
+                <h2 class="subTitulo">Arrendatario</h2>
+                <input type="text" placeholder="Nombre">
+                <input type="text" placeholder="DNI"maxlength="8">
+                <input type="text" placeholder="Celular" maxlength="9">
+                <input type="text" placeholder="Direccion">
+                <canvas class="canvas"></canvas>
+                <button data-action="limpiar" data-form="fotografo">
+                    Limpiar Firma
+                  </button>
+                
+            </form>
+
+            <form action="" class="arrendador">
+                <h2 class="subTitulo">Arrendador</h2>
+                <input type="text" placeholder="Nombre">
+                <input type="text" placeholder="DNI" maxlength="8">
+                <input type="text" placeholder="Celular" maxlength="9">
+                <input type="text" placeholder="Direccion">
+                <canvas class="canvas"></canvas>
+                <button data-action="limpiar" data-form="fotografo">
+                    Limpiar Firma
+                  </button>
+            </form>
+
+            <form action="" class="inmueble">
+                <h2 class="subTitulo">Inmueble</h2>
+                <input type="text" placeholder="Direccion">
+                <input type="text" placeholder="Distrito">
+                <input type="text" placeholder="Provincia">
+            </form>
+            <form action="" class="fecha">
+                <h2 class="subTitulo">Datos del Contrato</h2>
+                <input type="date" placeholder="inicio">
+                <input type="text" class="renta" placeholder="Renta">
+                <input type="text" class="duracion" placeholder="Duracion">
+            </form>
+        </div>
+        <button id="generar">Generar Contrato</button>
+        <button id="imprimir">Imprimir Contrato</button>
+    </section>
+
+    <section class="generado">
+        <div class="cuerpoGenerado">
+            
+        </div>
+        
+    </section>
+ 
+
+    <script src="app.js"></script>
+</body>
+</html>
